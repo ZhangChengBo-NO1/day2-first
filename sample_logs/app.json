@@ -1,0 +1,15 @@
+{"timestamp": "2024-01-15T08:30:15Z", "level": "INFO", "message": "User login successful", "source": "auth-service", "user_id": "10001", "ip_address": "192.168.1.100", "trace_id": "trace-abc123"}
+{"timestamp": "2024-01-15T08:30:20Z", "level": "DEBUG", "message": "Database connection established", "source": "db-pool", "pool_size": 10}
+{"timestamp": "2024-01-15T08:31:05Z", "level": "INFO", "message": "Order created", "source": "order-service", "order_id": "ORD-2024-001", "amount": 299.99}
+{"timestamp": "2024-01-15T08:32:10Z", "level": "WARNING", "message": "Slow query detected", "source": "db-monitor", "duration": 2.5, "query": "SELECT * FROM orders"}
+{"timestamp": "2024-01-15T08:33:25Z", "level": "ERROR", "message": "Database connection timeout", "source": "db-pool", "host": "db-server-01"}
+{"timestamp": "2024-01-15T08:33:30Z", "level": "ERROR", "message": "Failed to process payment", "source": "payment-service", "order_id": "ORD-2024-001", "error": "Connection refused"}
+{"timestamp": "2024-01-15T08:34:00Z", "level": "INFO", "message": "Retry payment processing", "source": "payment-service", "order_id": "ORD-2024-001", "attempt": 1}
+{"timestamp": "2024-01-15T08:34:05Z", "level": "INFO", "message": "Payment successful", "source": "payment-service", "order_id": "ORD-2024-001", "transaction_id": "TXN-12345"}
+{"timestamp": "2024-01-15T08:35:15Z", "level": "DEBUG", "message": "Cache hit", "source": "cache-service", "ratio": 0.85, "key": "user:10001"}
+{"timestamp": "2024-01-15T08:36:20Z", "level": "WARNING", "message": "Memory usage high", "source": "system-monitor", "usage": "85%", "threshold": "80%"}
+{"timestamp": "2024-01-15T08:37:00Z", "level": "ERROR", "message": "NullPointerException in OrderService", "source": "order-service", "exception": "java.lang.NullPointerException", "line": 125}
+{"timestamp": "2024-01-15T08:37:05Z", "level": "CRITICAL", "message": "System shutdown initiated", "source": "system", "reason": "memory_exhausted"}
+{"timestamp": "2024-01-15T08:38:00Z", "level": "INFO", "message": "System restarted", "source": "system", "version": "2.1.0"}
+{"timestamp": "2024-01-15T08:39:10Z", "level": "INFO", "message": "User logout", "source": "auth-service", "user_id": "10001", "session_duration": 540}
+{"timestamp": "2024-01-15T08:40:00Z", "level": "DEBUG", "message": "Scheduled task completed", "source": "scheduler", "task": "daily_cleanup"}
