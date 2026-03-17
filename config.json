@@ -1,0 +1,57 @@
+{
+    "alert": {
+        "suppress_time": 300,
+        "aggregate_window": 60,
+        "email": {
+            "smtp_host": "smtp.example.com",
+            "smtp_port": 587,
+            "smtp_user": "your_email@example.com",
+            "smtp_password": "your_password",
+            "use_tls": true,
+            "from_address": "your_email@example.com",
+            "from_name": "日志告警系统"
+        },
+        "dingtalk": {
+            "webhook_url": "https://oapi.dingtalk.com/robot/send?access_token=YOUR_TOKEN",
+            "secret": "YOUR_SECRET",
+            "at_mobiles": [],
+            "at_user_ids": [],
+            "is_at_all": false
+        },
+        "webhook": {
+            "url": "https://your-webhook-url.com/alert",
+            "method": "POST",
+            "headers": {
+                "Content-Type": "application/json"
+            },
+            "timeout": 30
+        }
+    },
+    "report": {
+        "title": "日志分析报告",
+        "output_format": "html",
+        "include_charts": true,
+        "include_statistics": true,
+        "include_alerts": true,
+        "include_raw_logs": false,
+        "max_raw_logs": 100,
+        "chart_types": ["pie", "bar", "line"],
+        "theme": "light"
+    },
+    "elk": {
+        "elasticsearch_host": "localhost",
+        "elasticsearch_port": 9200,
+        "elasticsearch_index": "logs-*",
+        "kibana_host": "localhost",
+        "kibana_port": 5601,
+        "username": "",
+        "password": "",
+        "use_ssl": false,
+        "verify_certs": true
+    },
+    "processor": {
+        "batch_size": 10000,
+        "max_workers": 4,
+        "custom_patterns": {}
+    }
+}
